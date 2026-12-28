@@ -16,7 +16,7 @@ Right now I'm:
 - **Languages:** Python · JavaScript · Kotlin · SQL · C · C++ · C# · Java · R
 - **Web & APIs:** React · Node.js · Flask · REST · Auth0 / JWT · HTML/CSS
 - **Data:** pandas · NumPy · MySQL · SQL Server · MongoDB · Google Cloud Datastore · Power BI
-- **Mobile, graphics & games:** Android (Kotlin) · OpenGL / GLSL shaders · Unity
+- **Mobile, graphics & games:** Android (Kotlin) · OpenGL / GLSL shaders · Unity · Godot (GDScript)
 - **Tools:** Git · Docker · Google Cloud (App Engine, Cloud Storage) · Figma · Wireshark
 - **Testing & CI:** unittest · pytest · flake8 · GitHub Actions (CI/CD)
 
@@ -26,6 +26,7 @@ Right now I'm:
 
 | Project | What it is | Tech |
 |---|---|---|
+| **Shobeh (شعبه): Persian Detective Game (Android)** | A free mystery game in Persian where you play an investigating judge. In each of its 10 cases you read the file, give police orders on a limited budget, question people in a 3D office, and issue a charge backed by three proofs; every case teaches a point of criminal law. Includes a right-to-left interface, illustrated cutscenes, and Python tools that generate and validate the case data. Built with AI-assisted development, with a signed Android release prepared for the Iranian app stores Cafe Bazaar and Myket. | Godot 4, GDScript, Python, Android |
 | **Course Management REST API** | A cloud-hosted REST API with user login, role-based access (admin / instructor / student), course enrollment, and avatar image upload and download. | Python, Flask, Google Cloud Datastore & Storage, Auth0 JWT, App Engine |
 | **[LIVE: Language Immersion Virtual Environment](https://github.com/starrynight12/LIVE)** | A team-built Unity game that teaches languages through real-world scenarios. I built the localization content: UI text and task scripts in 14 languages, including Mandarin, Arabic, Hindi, Japanese, and Urdu. | Unity, C#, JSON |
 | **OpenGL Graphics & Shaders** | Real-time GPU graphics: a stormy ocean built from Gerstner waves with analytic normals and 3D-noise bump mapping, plus a salmon that swims using a sine-wave vertex shader. | C++, OpenGL, GLSL, glman |
